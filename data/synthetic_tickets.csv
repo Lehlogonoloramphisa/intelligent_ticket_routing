@@ -1,0 +1,501 @@
+ticket_id,category,sub_category,title,description,solution
+TKT0000,Billing,Invoice Issue,Invoice Issue issue #0,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0001,Billing,Invoice Issue,Invoice Issue issue #1,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0002,General,Feedback,Feedback issue #2,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0003,Account,Profile Update,Profile Update issue #3,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0004,Technical,Login Problem,Login Problem issue #4,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0005,Billing,Invoice Issue,Invoice Issue issue #5,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0006,Technical,Login Problem,Login Problem issue #6,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0007,Sales,Product Inquiry,Product Inquiry issue #7,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0008,Billing,Refund Request,Refund Request issue #8,This ticket describes a problem related to refund request.,Submit a refund request via our refund portal. Support will process it within 5 days.
+TKT0009,Account,Password Reset,Password Reset issue #9,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0010,General,Complaint,Complaint issue #10,This ticket describes a problem related to complaint.,Submit your complaint via the support form; we will follow up.
+TKT0011,General,Complaint,Complaint issue #11,This ticket describes a problem related to complaint.,Submit your complaint via the support form; we will follow up.
+TKT0012,Account,Password Reset,Password Reset issue #12,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0013,Technical,App Crash,App Crash issue #13,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0014,General,Feedback,Feedback issue #14,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0015,Technical,Feature Request,Feature Request issue #15,This ticket describes a problem related to feature request.,Submit your feature request; our product team will review it.
+TKT0016,Billing,Refund Request,Refund Request issue #16,This ticket describes a problem related to refund request.,Submit a refund request via our refund portal. Support will process it within 5 days.
+TKT0017,Account,Profile Update,Profile Update issue #17,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0018,General,Feedback,Feedback issue #18,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0019,Sales,Product Inquiry,Product Inquiry issue #19,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0020,Technical,Feature Request,Feature Request issue #20,This ticket describes a problem related to feature request.,Submit your feature request; our product team will review it.
+TKT0021,Technical,App Crash,App Crash issue #21,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0022,Billing,Invoice Issue,Invoice Issue issue #22,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0023,Sales,Product Inquiry,Product Inquiry issue #23,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0024,Sales,Discount Request,Discount Request issue #24,This ticket describes a problem related to discount request.,Submit a discount request via the sales portal.
+TKT0025,General,Other,Other issue #25,This ticket describes a problem related to other.,Contact support for assistance.
+TKT0026,Account,Profile Update,Profile Update issue #26,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0027,Account,Profile Update,Profile Update issue #27,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0028,Account,Profile Update,Profile Update issue #28,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0029,Billing,Payment Failed,Payment Failed issue #29,This ticket describes a problem related to payment failed.,Ensure your payment method is valid and retry the transaction.
+TKT0030,Technical,Login Problem,Login Problem issue #30,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0031,Technical,App Crash,App Crash issue #31,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0032,Billing,Invoice Issue,Invoice Issue issue #32,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0033,Sales,Product Inquiry,Product Inquiry issue #33,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0034,Sales,Order Status,Order Status issue #34,This ticket describes a problem related to order status.,Track your order status in the orders portal.
+TKT0035,Technical,Feature Request,Feature Request issue #35,This ticket describes a problem related to feature request.,Submit your feature request; our product team will review it.
+TKT0036,Technical,App Crash,App Crash issue #36,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0037,Technical,Login Problem,Login Problem issue #37,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0038,Account,Account Deletion,Account Deletion issue #38,This ticket describes a problem related to account deletion.,Submit an account deletion request via support.
+TKT0039,Technical,Login Problem,Login Problem issue #39,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0040,Technical,Login Problem,Login Problem issue #40,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0041,Technical,App Crash,App Crash issue #41,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0042,Technical,Login Problem,Login Problem issue #42,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0043,General,Complaint,Complaint issue #43,This ticket describes a problem related to complaint.,Submit your complaint via the support form; we will follow up.
+TKT0044,General,Other,Other issue #44,This ticket describes a problem related to other.,Contact support for assistance.
+TKT0045,Sales,Product Inquiry,Product Inquiry issue #45,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0046,General,Feedback,Feedback issue #46,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0047,Account,Password Reset,Password Reset issue #47,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0048,General,Feedback,Feedback issue #48,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0049,Sales,Product Inquiry,Product Inquiry issue #49,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0050,Technical,App Crash,App Crash issue #50,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0051,Account,Profile Update,Profile Update issue #51,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0052,General,Complaint,Complaint issue #52,This ticket describes a problem related to complaint.,Submit your complaint via the support form; we will follow up.
+TKT0053,Billing,Invoice Issue,Invoice Issue issue #53,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0054,Billing,Payment Failed,Payment Failed issue #54,This ticket describes a problem related to payment failed.,Ensure your payment method is valid and retry the transaction.
+TKT0055,Technical,App Crash,App Crash issue #55,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0056,General,Complaint,Complaint issue #56,This ticket describes a problem related to complaint.,Submit your complaint via the support form; we will follow up.
+TKT0057,Sales,Product Inquiry,Product Inquiry issue #57,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0058,Billing,Invoice Issue,Invoice Issue issue #58,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0059,Sales,Order Status,Order Status issue #59,This ticket describes a problem related to order status.,Track your order status in the orders portal.
+TKT0060,Account,Profile Update,Profile Update issue #60,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0061,Sales,Product Inquiry,Product Inquiry issue #61,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0062,General,Complaint,Complaint issue #62,This ticket describes a problem related to complaint.,Submit your complaint via the support form; we will follow up.
+TKT0063,Technical,Feature Request,Feature Request issue #63,This ticket describes a problem related to feature request.,Submit your feature request; our product team will review it.
+TKT0064,Technical,App Crash,App Crash issue #64,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0065,Billing,Payment Failed,Payment Failed issue #65,This ticket describes a problem related to payment failed.,Ensure your payment method is valid and retry the transaction.
+TKT0066,Sales,Discount Request,Discount Request issue #66,This ticket describes a problem related to discount request.,Submit a discount request via the sales portal.
+TKT0067,General,Feedback,Feedback issue #67,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0068,Sales,Discount Request,Discount Request issue #68,This ticket describes a problem related to discount request.,Submit a discount request via the sales portal.
+TKT0069,Account,Account Deletion,Account Deletion issue #69,This ticket describes a problem related to account deletion.,Submit an account deletion request via support.
+TKT0070,Billing,Refund Request,Refund Request issue #70,This ticket describes a problem related to refund request.,Submit a refund request via our refund portal. Support will process it within 5 days.
+TKT0071,General,Feedback,Feedback issue #71,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0072,Account,Account Deletion,Account Deletion issue #72,This ticket describes a problem related to account deletion.,Submit an account deletion request via support.
+TKT0073,Account,Password Reset,Password Reset issue #73,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0074,Account,Account Deletion,Account Deletion issue #74,This ticket describes a problem related to account deletion.,Submit an account deletion request via support.
+TKT0075,Sales,Discount Request,Discount Request issue #75,This ticket describes a problem related to discount request.,Submit a discount request via the sales portal.
+TKT0076,General,Feedback,Feedback issue #76,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0077,Account,Password Reset,Password Reset issue #77,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0078,Sales,Product Inquiry,Product Inquiry issue #78,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0079,Technical,Feature Request,Feature Request issue #79,This ticket describes a problem related to feature request.,Submit your feature request; our product team will review it.
+TKT0080,Technical,Login Problem,Login Problem issue #80,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0081,Sales,Order Status,Order Status issue #81,This ticket describes a problem related to order status.,Track your order status in the orders portal.
+TKT0082,Sales,Product Inquiry,Product Inquiry issue #82,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0083,General,Other,Other issue #83,This ticket describes a problem related to other.,Contact support for assistance.
+TKT0084,Technical,Login Problem,Login Problem issue #84,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0085,General,Other,Other issue #85,This ticket describes a problem related to other.,Contact support for assistance.
+TKT0086,Account,Profile Update,Profile Update issue #86,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0087,General,Complaint,Complaint issue #87,This ticket describes a problem related to complaint.,Submit your complaint via the support form; we will follow up.
+TKT0088,General,Complaint,Complaint issue #88,This ticket describes a problem related to complaint.,Submit your complaint via the support form; we will follow up.
+TKT0089,Billing,Payment Failed,Payment Failed issue #89,This ticket describes a problem related to payment failed.,Ensure your payment method is valid and retry the transaction.
+TKT0090,Sales,Order Status,Order Status issue #90,This ticket describes a problem related to order status.,Track your order status in the orders portal.
+TKT0091,Account,Password Reset,Password Reset issue #91,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0092,Billing,Payment Failed,Payment Failed issue #92,This ticket describes a problem related to payment failed.,Ensure your payment method is valid and retry the transaction.
+TKT0093,Sales,Discount Request,Discount Request issue #93,This ticket describes a problem related to discount request.,Submit a discount request via the sales portal.
+TKT0094,Sales,Discount Request,Discount Request issue #94,This ticket describes a problem related to discount request.,Submit a discount request via the sales portal.
+TKT0095,General,Feedback,Feedback issue #95,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0096,Account,Password Reset,Password Reset issue #96,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0097,Account,Password Reset,Password Reset issue #97,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0098,Account,Password Reset,Password Reset issue #98,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0099,Billing,Refund Request,Refund Request issue #99,This ticket describes a problem related to refund request.,Submit a refund request via our refund portal. Support will process it within 5 days.
+TKT0100,General,Other,Other issue #100,This ticket describes a problem related to other.,Contact support for assistance.
+TKT0101,Account,Password Reset,Password Reset issue #101,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0102,General,Feedback,Feedback issue #102,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0103,Technical,Feature Request,Feature Request issue #103,This ticket describes a problem related to feature request.,Submit your feature request; our product team will review it.
+TKT0104,Technical,Feature Request,Feature Request issue #104,This ticket describes a problem related to feature request.,Submit your feature request; our product team will review it.
+TKT0105,Billing,Refund Request,Refund Request issue #105,This ticket describes a problem related to refund request.,Submit a refund request via our refund portal. Support will process it within 5 days.
+TKT0106,Account,Password Reset,Password Reset issue #106,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0107,Technical,Login Problem,Login Problem issue #107,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0108,Technical,Feature Request,Feature Request issue #108,This ticket describes a problem related to feature request.,Submit your feature request; our product team will review it.
+TKT0109,Technical,Feature Request,Feature Request issue #109,This ticket describes a problem related to feature request.,Submit your feature request; our product team will review it.
+TKT0110,Sales,Discount Request,Discount Request issue #110,This ticket describes a problem related to discount request.,Submit a discount request via the sales portal.
+TKT0111,Technical,App Crash,App Crash issue #111,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0112,Technical,App Crash,App Crash issue #112,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0113,Account,Profile Update,Profile Update issue #113,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0114,Billing,Payment Failed,Payment Failed issue #114,This ticket describes a problem related to payment failed.,Ensure your payment method is valid and retry the transaction.
+TKT0115,Technical,Feature Request,Feature Request issue #115,This ticket describes a problem related to feature request.,Submit your feature request; our product team will review it.
+TKT0116,Technical,Feature Request,Feature Request issue #116,This ticket describes a problem related to feature request.,Submit your feature request; our product team will review it.
+TKT0117,Sales,Discount Request,Discount Request issue #117,This ticket describes a problem related to discount request.,Submit a discount request via the sales portal.
+TKT0118,General,Other,Other issue #118,This ticket describes a problem related to other.,Contact support for assistance.
+TKT0119,Account,Profile Update,Profile Update issue #119,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0120,Billing,Refund Request,Refund Request issue #120,This ticket describes a problem related to refund request.,Submit a refund request via our refund portal. Support will process it within 5 days.
+TKT0121,General,Feedback,Feedback issue #121,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0122,General,Other,Other issue #122,This ticket describes a problem related to other.,Contact support for assistance.
+TKT0123,General,Feedback,Feedback issue #123,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0124,Technical,App Crash,App Crash issue #124,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0125,Account,Password Reset,Password Reset issue #125,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0126,General,Other,Other issue #126,This ticket describes a problem related to other.,Contact support for assistance.
+TKT0127,Technical,Feature Request,Feature Request issue #127,This ticket describes a problem related to feature request.,Submit your feature request; our product team will review it.
+TKT0128,Technical,Login Problem,Login Problem issue #128,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0129,Billing,Payment Failed,Payment Failed issue #129,This ticket describes a problem related to payment failed.,Ensure your payment method is valid and retry the transaction.
+TKT0130,Technical,App Crash,App Crash issue #130,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0131,Account,Profile Update,Profile Update issue #131,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0132,Sales,Order Status,Order Status issue #132,This ticket describes a problem related to order status.,Track your order status in the orders portal.
+TKT0133,Account,Account Deletion,Account Deletion issue #133,This ticket describes a problem related to account deletion.,Submit an account deletion request via support.
+TKT0134,Billing,Invoice Issue,Invoice Issue issue #134,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0135,General,Other,Other issue #135,This ticket describes a problem related to other.,Contact support for assistance.
+TKT0136,Billing,Invoice Issue,Invoice Issue issue #136,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0137,Billing,Payment Failed,Payment Failed issue #137,This ticket describes a problem related to payment failed.,Ensure your payment method is valid and retry the transaction.
+TKT0138,Account,Account Deletion,Account Deletion issue #138,This ticket describes a problem related to account deletion.,Submit an account deletion request via support.
+TKT0139,General,Other,Other issue #139,This ticket describes a problem related to other.,Contact support for assistance.
+TKT0140,Billing,Invoice Issue,Invoice Issue issue #140,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0141,Technical,Login Problem,Login Problem issue #141,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0142,Account,Password Reset,Password Reset issue #142,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0143,Account,Profile Update,Profile Update issue #143,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0144,Account,Password Reset,Password Reset issue #144,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0145,Account,Account Deletion,Account Deletion issue #145,This ticket describes a problem related to account deletion.,Submit an account deletion request via support.
+TKT0146,Sales,Product Inquiry,Product Inquiry issue #146,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0147,Account,Profile Update,Profile Update issue #147,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0148,Billing,Invoice Issue,Invoice Issue issue #148,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0149,Account,Password Reset,Password Reset issue #149,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0150,Sales,Discount Request,Discount Request issue #150,This ticket describes a problem related to discount request.,Submit a discount request via the sales portal.
+TKT0151,General,Feedback,Feedback issue #151,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0152,Technical,App Crash,App Crash issue #152,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0153,General,Complaint,Complaint issue #153,This ticket describes a problem related to complaint.,Submit your complaint via the support form; we will follow up.
+TKT0154,Sales,Product Inquiry,Product Inquiry issue #154,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0155,Sales,Order Status,Order Status issue #155,This ticket describes a problem related to order status.,Track your order status in the orders portal.
+TKT0156,Billing,Refund Request,Refund Request issue #156,This ticket describes a problem related to refund request.,Submit a refund request via our refund portal. Support will process it within 5 days.
+TKT0157,Billing,Payment Failed,Payment Failed issue #157,This ticket describes a problem related to payment failed.,Ensure your payment method is valid and retry the transaction.
+TKT0158,Billing,Payment Failed,Payment Failed issue #158,This ticket describes a problem related to payment failed.,Ensure your payment method is valid and retry the transaction.
+TKT0159,Account,Profile Update,Profile Update issue #159,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0160,Billing,Refund Request,Refund Request issue #160,This ticket describes a problem related to refund request.,Submit a refund request via our refund portal. Support will process it within 5 days.
+TKT0161,Account,Profile Update,Profile Update issue #161,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0162,Technical,App Crash,App Crash issue #162,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0163,Account,Profile Update,Profile Update issue #163,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0164,General,Feedback,Feedback issue #164,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0165,Account,Password Reset,Password Reset issue #165,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0166,Sales,Discount Request,Discount Request issue #166,This ticket describes a problem related to discount request.,Submit a discount request via the sales portal.
+TKT0167,Sales,Order Status,Order Status issue #167,This ticket describes a problem related to order status.,Track your order status in the orders portal.
+TKT0168,Sales,Order Status,Order Status issue #168,This ticket describes a problem related to order status.,Track your order status in the orders portal.
+TKT0169,Sales,Order Status,Order Status issue #169,This ticket describes a problem related to order status.,Track your order status in the orders portal.
+TKT0170,Billing,Payment Failed,Payment Failed issue #170,This ticket describes a problem related to payment failed.,Ensure your payment method is valid and retry the transaction.
+TKT0171,Technical,Login Problem,Login Problem issue #171,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0172,Sales,Product Inquiry,Product Inquiry issue #172,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0173,Sales,Discount Request,Discount Request issue #173,This ticket describes a problem related to discount request.,Submit a discount request via the sales portal.
+TKT0174,Technical,Login Problem,Login Problem issue #174,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0175,Account,Password Reset,Password Reset issue #175,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0176,General,Complaint,Complaint issue #176,This ticket describes a problem related to complaint.,Submit your complaint via the support form; we will follow up.
+TKT0177,General,Feedback,Feedback issue #177,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0178,Technical,App Crash,App Crash issue #178,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0179,Sales,Order Status,Order Status issue #179,This ticket describes a problem related to order status.,Track your order status in the orders portal.
+TKT0180,Billing,Invoice Issue,Invoice Issue issue #180,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0181,Technical,App Crash,App Crash issue #181,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0182,Sales,Order Status,Order Status issue #182,This ticket describes a problem related to order status.,Track your order status in the orders portal.
+TKT0183,Technical,Login Problem,Login Problem issue #183,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0184,General,Other,Other issue #184,This ticket describes a problem related to other.,Contact support for assistance.
+TKT0185,Technical,Feature Request,Feature Request issue #185,This ticket describes a problem related to feature request.,Submit your feature request; our product team will review it.
+TKT0186,Technical,App Crash,App Crash issue #186,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0187,Technical,App Crash,App Crash issue #187,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0188,General,Other,Other issue #188,This ticket describes a problem related to other.,Contact support for assistance.
+TKT0189,Sales,Product Inquiry,Product Inquiry issue #189,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0190,Account,Account Deletion,Account Deletion issue #190,This ticket describes a problem related to account deletion.,Submit an account deletion request via support.
+TKT0191,Billing,Refund Request,Refund Request issue #191,This ticket describes a problem related to refund request.,Submit a refund request via our refund portal. Support will process it within 5 days.
+TKT0192,Billing,Payment Failed,Payment Failed issue #192,This ticket describes a problem related to payment failed.,Ensure your payment method is valid and retry the transaction.
+TKT0193,Technical,Login Problem,Login Problem issue #193,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0194,General,Feedback,Feedback issue #194,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0195,Technical,Feature Request,Feature Request issue #195,This ticket describes a problem related to feature request.,Submit your feature request; our product team will review it.
+TKT0196,Account,Profile Update,Profile Update issue #196,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0197,Account,Password Reset,Password Reset issue #197,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0198,Sales,Order Status,Order Status issue #198,This ticket describes a problem related to order status.,Track your order status in the orders portal.
+TKT0199,Account,Profile Update,Profile Update issue #199,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0200,General,Feedback,Feedback issue #200,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0201,Billing,Payment Failed,Payment Failed issue #201,This ticket describes a problem related to payment failed.,Ensure your payment method is valid and retry the transaction.
+TKT0202,Account,Account Deletion,Account Deletion issue #202,This ticket describes a problem related to account deletion.,Submit an account deletion request via support.
+TKT0203,Account,Account Deletion,Account Deletion issue #203,This ticket describes a problem related to account deletion.,Submit an account deletion request via support.
+TKT0204,Billing,Invoice Issue,Invoice Issue issue #204,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0205,Sales,Product Inquiry,Product Inquiry issue #205,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0206,Sales,Product Inquiry,Product Inquiry issue #206,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0207,Technical,Feature Request,Feature Request issue #207,This ticket describes a problem related to feature request.,Submit your feature request; our product team will review it.
+TKT0208,Billing,Refund Request,Refund Request issue #208,This ticket describes a problem related to refund request.,Submit a refund request via our refund portal. Support will process it within 5 days.
+TKT0209,Billing,Payment Failed,Payment Failed issue #209,This ticket describes a problem related to payment failed.,Ensure your payment method is valid and retry the transaction.
+TKT0210,Technical,App Crash,App Crash issue #210,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0211,Billing,Refund Request,Refund Request issue #211,This ticket describes a problem related to refund request.,Submit a refund request via our refund portal. Support will process it within 5 days.
+TKT0212,General,Feedback,Feedback issue #212,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0213,Sales,Product Inquiry,Product Inquiry issue #213,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0214,Account,Password Reset,Password Reset issue #214,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0215,General,Other,Other issue #215,This ticket describes a problem related to other.,Contact support for assistance.
+TKT0216,Account,Account Deletion,Account Deletion issue #216,This ticket describes a problem related to account deletion.,Submit an account deletion request via support.
+TKT0217,General,Feedback,Feedback issue #217,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0218,General,Complaint,Complaint issue #218,This ticket describes a problem related to complaint.,Submit your complaint via the support form; we will follow up.
+TKT0219,Technical,Feature Request,Feature Request issue #219,This ticket describes a problem related to feature request.,Submit your feature request; our product team will review it.
+TKT0220,Technical,Feature Request,Feature Request issue #220,This ticket describes a problem related to feature request.,Submit your feature request; our product team will review it.
+TKT0221,Technical,App Crash,App Crash issue #221,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0222,Billing,Invoice Issue,Invoice Issue issue #222,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0223,General,Other,Other issue #223,This ticket describes a problem related to other.,Contact support for assistance.
+TKT0224,General,Complaint,Complaint issue #224,This ticket describes a problem related to complaint.,Submit your complaint via the support form; we will follow up.
+TKT0225,Technical,Feature Request,Feature Request issue #225,This ticket describes a problem related to feature request.,Submit your feature request; our product team will review it.
+TKT0226,Technical,Feature Request,Feature Request issue #226,This ticket describes a problem related to feature request.,Submit your feature request; our product team will review it.
+TKT0227,Sales,Discount Request,Discount Request issue #227,This ticket describes a problem related to discount request.,Submit a discount request via the sales portal.
+TKT0228,Sales,Product Inquiry,Product Inquiry issue #228,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0229,General,Complaint,Complaint issue #229,This ticket describes a problem related to complaint.,Submit your complaint via the support form; we will follow up.
+TKT0230,Account,Account Deletion,Account Deletion issue #230,This ticket describes a problem related to account deletion.,Submit an account deletion request via support.
+TKT0231,Technical,App Crash,App Crash issue #231,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0232,Sales,Discount Request,Discount Request issue #232,This ticket describes a problem related to discount request.,Submit a discount request via the sales portal.
+TKT0233,Account,Password Reset,Password Reset issue #233,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0234,Sales,Discount Request,Discount Request issue #234,This ticket describes a problem related to discount request.,Submit a discount request via the sales portal.
+TKT0235,Account,Password Reset,Password Reset issue #235,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0236,Sales,Discount Request,Discount Request issue #236,This ticket describes a problem related to discount request.,Submit a discount request via the sales portal.
+TKT0237,Billing,Payment Failed,Payment Failed issue #237,This ticket describes a problem related to payment failed.,Ensure your payment method is valid and retry the transaction.
+TKT0238,Sales,Order Status,Order Status issue #238,This ticket describes a problem related to order status.,Track your order status in the orders portal.
+TKT0239,Account,Profile Update,Profile Update issue #239,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0240,Technical,Feature Request,Feature Request issue #240,This ticket describes a problem related to feature request.,Submit your feature request; our product team will review it.
+TKT0241,Sales,Order Status,Order Status issue #241,This ticket describes a problem related to order status.,Track your order status in the orders portal.
+TKT0242,General,Feedback,Feedback issue #242,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0243,General,Other,Other issue #243,This ticket describes a problem related to other.,Contact support for assistance.
+TKT0244,General,Other,Other issue #244,This ticket describes a problem related to other.,Contact support for assistance.
+TKT0245,Account,Account Deletion,Account Deletion issue #245,This ticket describes a problem related to account deletion.,Submit an account deletion request via support.
+TKT0246,Billing,Payment Failed,Payment Failed issue #246,This ticket describes a problem related to payment failed.,Ensure your payment method is valid and retry the transaction.
+TKT0247,Billing,Payment Failed,Payment Failed issue #247,This ticket describes a problem related to payment failed.,Ensure your payment method is valid and retry the transaction.
+TKT0248,Sales,Order Status,Order Status issue #248,This ticket describes a problem related to order status.,Track your order status in the orders portal.
+TKT0249,General,Complaint,Complaint issue #249,This ticket describes a problem related to complaint.,Submit your complaint via the support form; we will follow up.
+TKT0250,General,Feedback,Feedback issue #250,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0251,Technical,App Crash,App Crash issue #251,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0252,Technical,App Crash,App Crash issue #252,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0253,Billing,Payment Failed,Payment Failed issue #253,This ticket describes a problem related to payment failed.,Ensure your payment method is valid and retry the transaction.
+TKT0254,Sales,Order Status,Order Status issue #254,This ticket describes a problem related to order status.,Track your order status in the orders portal.
+TKT0255,Account,Account Deletion,Account Deletion issue #255,This ticket describes a problem related to account deletion.,Submit an account deletion request via support.
+TKT0256,Billing,Invoice Issue,Invoice Issue issue #256,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0257,General,Complaint,Complaint issue #257,This ticket describes a problem related to complaint.,Submit your complaint via the support form; we will follow up.
+TKT0258,Technical,Login Problem,Login Problem issue #258,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0259,Technical,Feature Request,Feature Request issue #259,This ticket describes a problem related to feature request.,Submit your feature request; our product team will review it.
+TKT0260,Sales,Order Status,Order Status issue #260,This ticket describes a problem related to order status.,Track your order status in the orders portal.
+TKT0261,Account,Account Deletion,Account Deletion issue #261,This ticket describes a problem related to account deletion.,Submit an account deletion request via support.
+TKT0262,Billing,Payment Failed,Payment Failed issue #262,This ticket describes a problem related to payment failed.,Ensure your payment method is valid and retry the transaction.
+TKT0263,General,Feedback,Feedback issue #263,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0264,Technical,Login Problem,Login Problem issue #264,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0265,Technical,Login Problem,Login Problem issue #265,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0266,Sales,Order Status,Order Status issue #266,This ticket describes a problem related to order status.,Track your order status in the orders portal.
+TKT0267,Sales,Discount Request,Discount Request issue #267,This ticket describes a problem related to discount request.,Submit a discount request via the sales portal.
+TKT0268,Technical,Login Problem,Login Problem issue #268,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0269,General,Feedback,Feedback issue #269,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0270,Billing,Payment Failed,Payment Failed issue #270,This ticket describes a problem related to payment failed.,Ensure your payment method is valid and retry the transaction.
+TKT0271,General,Feedback,Feedback issue #271,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0272,General,Feedback,Feedback issue #272,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0273,General,Complaint,Complaint issue #273,This ticket describes a problem related to complaint.,Submit your complaint via the support form; we will follow up.
+TKT0274,General,Other,Other issue #274,This ticket describes a problem related to other.,Contact support for assistance.
+TKT0275,General,Other,Other issue #275,This ticket describes a problem related to other.,Contact support for assistance.
+TKT0276,Technical,App Crash,App Crash issue #276,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0277,Billing,Payment Failed,Payment Failed issue #277,This ticket describes a problem related to payment failed.,Ensure your payment method is valid and retry the transaction.
+TKT0278,General,Complaint,Complaint issue #278,This ticket describes a problem related to complaint.,Submit your complaint via the support form; we will follow up.
+TKT0279,Technical,Login Problem,Login Problem issue #279,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0280,Technical,Feature Request,Feature Request issue #280,This ticket describes a problem related to feature request.,Submit your feature request; our product team will review it.
+TKT0281,Account,Profile Update,Profile Update issue #281,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0282,Technical,Feature Request,Feature Request issue #282,This ticket describes a problem related to feature request.,Submit your feature request; our product team will review it.
+TKT0283,Sales,Order Status,Order Status issue #283,This ticket describes a problem related to order status.,Track your order status in the orders portal.
+TKT0284,Sales,Discount Request,Discount Request issue #284,This ticket describes a problem related to discount request.,Submit a discount request via the sales portal.
+TKT0285,Sales,Order Status,Order Status issue #285,This ticket describes a problem related to order status.,Track your order status in the orders portal.
+TKT0286,Account,Password Reset,Password Reset issue #286,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0287,Account,Profile Update,Profile Update issue #287,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0288,Technical,Login Problem,Login Problem issue #288,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0289,Technical,App Crash,App Crash issue #289,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0290,Technical,Login Problem,Login Problem issue #290,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0291,Account,Account Deletion,Account Deletion issue #291,This ticket describes a problem related to account deletion.,Submit an account deletion request via support.
+TKT0292,General,Other,Other issue #292,This ticket describes a problem related to other.,Contact support for assistance.
+TKT0293,Technical,Login Problem,Login Problem issue #293,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0294,Sales,Discount Request,Discount Request issue #294,This ticket describes a problem related to discount request.,Submit a discount request via the sales portal.
+TKT0295,General,Other,Other issue #295,This ticket describes a problem related to other.,Contact support for assistance.
+TKT0296,General,Other,Other issue #296,This ticket describes a problem related to other.,Contact support for assistance.
+TKT0297,Sales,Discount Request,Discount Request issue #297,This ticket describes a problem related to discount request.,Submit a discount request via the sales portal.
+TKT0298,Technical,Login Problem,Login Problem issue #298,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0299,Account,Password Reset,Password Reset issue #299,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0300,General,Other,Other issue #300,This ticket describes a problem related to other.,Contact support for assistance.
+TKT0301,Technical,Login Problem,Login Problem issue #301,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0302,General,Complaint,Complaint issue #302,This ticket describes a problem related to complaint.,Submit your complaint via the support form; we will follow up.
+TKT0303,Account,Password Reset,Password Reset issue #303,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0304,Billing,Invoice Issue,Invoice Issue issue #304,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0305,General,Feedback,Feedback issue #305,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0306,Technical,Login Problem,Login Problem issue #306,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0307,Account,Profile Update,Profile Update issue #307,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0308,Technical,App Crash,App Crash issue #308,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0309,Technical,Login Problem,Login Problem issue #309,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0310,Billing,Payment Failed,Payment Failed issue #310,This ticket describes a problem related to payment failed.,Ensure your payment method is valid and retry the transaction.
+TKT0311,Billing,Refund Request,Refund Request issue #311,This ticket describes a problem related to refund request.,Submit a refund request via our refund portal. Support will process it within 5 days.
+TKT0312,Account,Account Deletion,Account Deletion issue #312,This ticket describes a problem related to account deletion.,Submit an account deletion request via support.
+TKT0313,General,Feedback,Feedback issue #313,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0314,Billing,Payment Failed,Payment Failed issue #314,This ticket describes a problem related to payment failed.,Ensure your payment method is valid and retry the transaction.
+TKT0315,General,Other,Other issue #315,This ticket describes a problem related to other.,Contact support for assistance.
+TKT0316,Account,Password Reset,Password Reset issue #316,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0317,Account,Password Reset,Password Reset issue #317,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0318,Billing,Refund Request,Refund Request issue #318,This ticket describes a problem related to refund request.,Submit a refund request via our refund portal. Support will process it within 5 days.
+TKT0319,Technical,Feature Request,Feature Request issue #319,This ticket describes a problem related to feature request.,Submit your feature request; our product team will review it.
+TKT0320,General,Complaint,Complaint issue #320,This ticket describes a problem related to complaint.,Submit your complaint via the support form; we will follow up.
+TKT0321,Account,Account Deletion,Account Deletion issue #321,This ticket describes a problem related to account deletion.,Submit an account deletion request via support.
+TKT0322,Billing,Payment Failed,Payment Failed issue #322,This ticket describes a problem related to payment failed.,Ensure your payment method is valid and retry the transaction.
+TKT0323,Account,Password Reset,Password Reset issue #323,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0324,Sales,Order Status,Order Status issue #324,This ticket describes a problem related to order status.,Track your order status in the orders portal.
+TKT0325,Sales,Order Status,Order Status issue #325,This ticket describes a problem related to order status.,Track your order status in the orders portal.
+TKT0326,Account,Account Deletion,Account Deletion issue #326,This ticket describes a problem related to account deletion.,Submit an account deletion request via support.
+TKT0327,Billing,Invoice Issue,Invoice Issue issue #327,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0328,Billing,Payment Failed,Payment Failed issue #328,This ticket describes a problem related to payment failed.,Ensure your payment method is valid and retry the transaction.
+TKT0329,Account,Profile Update,Profile Update issue #329,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0330,Billing,Invoice Issue,Invoice Issue issue #330,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0331,Technical,Login Problem,Login Problem issue #331,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0332,Account,Account Deletion,Account Deletion issue #332,This ticket describes a problem related to account deletion.,Submit an account deletion request via support.
+TKT0333,Account,Account Deletion,Account Deletion issue #333,This ticket describes a problem related to account deletion.,Submit an account deletion request via support.
+TKT0334,Account,Password Reset,Password Reset issue #334,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0335,Technical,Login Problem,Login Problem issue #335,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0336,Sales,Order Status,Order Status issue #336,This ticket describes a problem related to order status.,Track your order status in the orders portal.
+TKT0337,Technical,App Crash,App Crash issue #337,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0338,Sales,Order Status,Order Status issue #338,This ticket describes a problem related to order status.,Track your order status in the orders portal.
+TKT0339,Billing,Refund Request,Refund Request issue #339,This ticket describes a problem related to refund request.,Submit a refund request via our refund portal. Support will process it within 5 days.
+TKT0340,General,Complaint,Complaint issue #340,This ticket describes a problem related to complaint.,Submit your complaint via the support form; we will follow up.
+TKT0341,Billing,Payment Failed,Payment Failed issue #341,This ticket describes a problem related to payment failed.,Ensure your payment method is valid and retry the transaction.
+TKT0342,General,Complaint,Complaint issue #342,This ticket describes a problem related to complaint.,Submit your complaint via the support form; we will follow up.
+TKT0343,Technical,App Crash,App Crash issue #343,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0344,Sales,Order Status,Order Status issue #344,This ticket describes a problem related to order status.,Track your order status in the orders portal.
+TKT0345,Technical,Login Problem,Login Problem issue #345,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0346,Billing,Refund Request,Refund Request issue #346,This ticket describes a problem related to refund request.,Submit a refund request via our refund portal. Support will process it within 5 days.
+TKT0347,Technical,App Crash,App Crash issue #347,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0348,Billing,Invoice Issue,Invoice Issue issue #348,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0349,Technical,App Crash,App Crash issue #349,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0350,Sales,Product Inquiry,Product Inquiry issue #350,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0351,Account,Profile Update,Profile Update issue #351,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0352,General,Complaint,Complaint issue #352,This ticket describes a problem related to complaint.,Submit your complaint via the support form; we will follow up.
+TKT0353,Technical,Login Problem,Login Problem issue #353,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0354,Billing,Payment Failed,Payment Failed issue #354,This ticket describes a problem related to payment failed.,Ensure your payment method is valid and retry the transaction.
+TKT0355,Sales,Product Inquiry,Product Inquiry issue #355,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0356,Billing,Payment Failed,Payment Failed issue #356,This ticket describes a problem related to payment failed.,Ensure your payment method is valid and retry the transaction.
+TKT0357,Billing,Refund Request,Refund Request issue #357,This ticket describes a problem related to refund request.,Submit a refund request via our refund portal. Support will process it within 5 days.
+TKT0358,Account,Profile Update,Profile Update issue #358,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0359,General,Feedback,Feedback issue #359,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0360,Sales,Product Inquiry,Product Inquiry issue #360,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0361,Billing,Invoice Issue,Invoice Issue issue #361,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0362,Sales,Discount Request,Discount Request issue #362,This ticket describes a problem related to discount request.,Submit a discount request via the sales portal.
+TKT0363,Billing,Refund Request,Refund Request issue #363,This ticket describes a problem related to refund request.,Submit a refund request via our refund portal. Support will process it within 5 days.
+TKT0364,Technical,Login Problem,Login Problem issue #364,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0365,Billing,Invoice Issue,Invoice Issue issue #365,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0366,Account,Profile Update,Profile Update issue #366,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0367,General,Complaint,Complaint issue #367,This ticket describes a problem related to complaint.,Submit your complaint via the support form; we will follow up.
+TKT0368,Technical,Login Problem,Login Problem issue #368,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0369,Billing,Invoice Issue,Invoice Issue issue #369,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0370,General,Complaint,Complaint issue #370,This ticket describes a problem related to complaint.,Submit your complaint via the support form; we will follow up.
+TKT0371,Technical,App Crash,App Crash issue #371,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0372,Technical,App Crash,App Crash issue #372,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0373,Sales,Discount Request,Discount Request issue #373,This ticket describes a problem related to discount request.,Submit a discount request via the sales portal.
+TKT0374,Sales,Order Status,Order Status issue #374,This ticket describes a problem related to order status.,Track your order status in the orders portal.
+TKT0375,General,Feedback,Feedback issue #375,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0376,Billing,Invoice Issue,Invoice Issue issue #376,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0377,Technical,Login Problem,Login Problem issue #377,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0378,General,Other,Other issue #378,This ticket describes a problem related to other.,Contact support for assistance.
+TKT0379,Sales,Discount Request,Discount Request issue #379,This ticket describes a problem related to discount request.,Submit a discount request via the sales portal.
+TKT0380,Sales,Product Inquiry,Product Inquiry issue #380,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0381,Billing,Invoice Issue,Invoice Issue issue #381,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0382,Billing,Payment Failed,Payment Failed issue #382,This ticket describes a problem related to payment failed.,Ensure your payment method is valid and retry the transaction.
+TKT0383,Sales,Product Inquiry,Product Inquiry issue #383,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0384,Sales,Discount Request,Discount Request issue #384,This ticket describes a problem related to discount request.,Submit a discount request via the sales portal.
+TKT0385,General,Other,Other issue #385,This ticket describes a problem related to other.,Contact support for assistance.
+TKT0386,Technical,App Crash,App Crash issue #386,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0387,Sales,Product Inquiry,Product Inquiry issue #387,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0388,Account,Profile Update,Profile Update issue #388,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0389,Account,Profile Update,Profile Update issue #389,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0390,Account,Account Deletion,Account Deletion issue #390,This ticket describes a problem related to account deletion.,Submit an account deletion request via support.
+TKT0391,Account,Profile Update,Profile Update issue #391,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0392,Technical,App Crash,App Crash issue #392,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0393,Billing,Invoice Issue,Invoice Issue issue #393,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0394,Account,Password Reset,Password Reset issue #394,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0395,Billing,Payment Failed,Payment Failed issue #395,This ticket describes a problem related to payment failed.,Ensure your payment method is valid and retry the transaction.
+TKT0396,Account,Password Reset,Password Reset issue #396,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0397,General,Complaint,Complaint issue #397,This ticket describes a problem related to complaint.,Submit your complaint via the support form; we will follow up.
+TKT0398,Technical,Feature Request,Feature Request issue #398,This ticket describes a problem related to feature request.,Submit your feature request; our product team will review it.
+TKT0399,General,Other,Other issue #399,This ticket describes a problem related to other.,Contact support for assistance.
+TKT0400,General,Complaint,Complaint issue #400,This ticket describes a problem related to complaint.,Submit your complaint via the support form; we will follow up.
+TKT0401,General,Complaint,Complaint issue #401,This ticket describes a problem related to complaint.,Submit your complaint via the support form; we will follow up.
+TKT0402,Technical,Feature Request,Feature Request issue #402,This ticket describes a problem related to feature request.,Submit your feature request; our product team will review it.
+TKT0403,General,Complaint,Complaint issue #403,This ticket describes a problem related to complaint.,Submit your complaint via the support form; we will follow up.
+TKT0404,Billing,Refund Request,Refund Request issue #404,This ticket describes a problem related to refund request.,Submit a refund request via our refund portal. Support will process it within 5 days.
+TKT0405,Billing,Refund Request,Refund Request issue #405,This ticket describes a problem related to refund request.,Submit a refund request via our refund portal. Support will process it within 5 days.
+TKT0406,Account,Profile Update,Profile Update issue #406,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0407,Sales,Discount Request,Discount Request issue #407,This ticket describes a problem related to discount request.,Submit a discount request via the sales portal.
+TKT0408,Account,Profile Update,Profile Update issue #408,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0409,Technical,Feature Request,Feature Request issue #409,This ticket describes a problem related to feature request.,Submit your feature request; our product team will review it.
+TKT0410,Technical,Feature Request,Feature Request issue #410,This ticket describes a problem related to feature request.,Submit your feature request; our product team will review it.
+TKT0411,Technical,Feature Request,Feature Request issue #411,This ticket describes a problem related to feature request.,Submit your feature request; our product team will review it.
+TKT0412,Sales,Order Status,Order Status issue #412,This ticket describes a problem related to order status.,Track your order status in the orders portal.
+TKT0413,Sales,Discount Request,Discount Request issue #413,This ticket describes a problem related to discount request.,Submit a discount request via the sales portal.
+TKT0414,Billing,Invoice Issue,Invoice Issue issue #414,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0415,Account,Account Deletion,Account Deletion issue #415,This ticket describes a problem related to account deletion.,Submit an account deletion request via support.
+TKT0416,Account,Password Reset,Password Reset issue #416,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0417,General,Feedback,Feedback issue #417,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0418,General,Feedback,Feedback issue #418,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0419,Account,Password Reset,Password Reset issue #419,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0420,Account,Account Deletion,Account Deletion issue #420,This ticket describes a problem related to account deletion.,Submit an account deletion request via support.
+TKT0421,Sales,Product Inquiry,Product Inquiry issue #421,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0422,Account,Profile Update,Profile Update issue #422,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0423,General,Feedback,Feedback issue #423,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0424,Sales,Product Inquiry,Product Inquiry issue #424,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0425,General,Complaint,Complaint issue #425,This ticket describes a problem related to complaint.,Submit your complaint via the support form; we will follow up.
+TKT0426,General,Feedback,Feedback issue #426,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0427,General,Feedback,Feedback issue #427,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0428,General,Other,Other issue #428,This ticket describes a problem related to other.,Contact support for assistance.
+TKT0429,General,Other,Other issue #429,This ticket describes a problem related to other.,Contact support for assistance.
+TKT0430,General,Other,Other issue #430,This ticket describes a problem related to other.,Contact support for assistance.
+TKT0431,Account,Password Reset,Password Reset issue #431,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0432,Billing,Invoice Issue,Invoice Issue issue #432,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0433,Technical,Login Problem,Login Problem issue #433,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0434,Sales,Order Status,Order Status issue #434,This ticket describes a problem related to order status.,Track your order status in the orders portal.
+TKT0435,Account,Profile Update,Profile Update issue #435,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0436,Sales,Product Inquiry,Product Inquiry issue #436,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0437,Sales,Product Inquiry,Product Inquiry issue #437,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0438,Account,Password Reset,Password Reset issue #438,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0439,Technical,Feature Request,Feature Request issue #439,This ticket describes a problem related to feature request.,Submit your feature request; our product team will review it.
+TKT0440,Technical,Feature Request,Feature Request issue #440,This ticket describes a problem related to feature request.,Submit your feature request; our product team will review it.
+TKT0441,Sales,Discount Request,Discount Request issue #441,This ticket describes a problem related to discount request.,Submit a discount request via the sales portal.
+TKT0442,Sales,Discount Request,Discount Request issue #442,This ticket describes a problem related to discount request.,Submit a discount request via the sales portal.
+TKT0443,Sales,Product Inquiry,Product Inquiry issue #443,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0444,Sales,Order Status,Order Status issue #444,This ticket describes a problem related to order status.,Track your order status in the orders portal.
+TKT0445,Billing,Invoice Issue,Invoice Issue issue #445,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0446,Billing,Invoice Issue,Invoice Issue issue #446,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0447,Billing,Payment Failed,Payment Failed issue #447,This ticket describes a problem related to payment failed.,Ensure your payment method is valid and retry the transaction.
+TKT0448,Technical,App Crash,App Crash issue #448,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0449,Billing,Invoice Issue,Invoice Issue issue #449,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0450,Sales,Order Status,Order Status issue #450,This ticket describes a problem related to order status.,Track your order status in the orders portal.
+TKT0451,Sales,Product Inquiry,Product Inquiry issue #451,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0452,Account,Account Deletion,Account Deletion issue #452,This ticket describes a problem related to account deletion.,Submit an account deletion request via support.
+TKT0453,General,Feedback,Feedback issue #453,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0454,Technical,App Crash,App Crash issue #454,This ticket describes a problem related to app crash.,Restart the app or reinstall. Contact support if it persists.
+TKT0455,Account,Profile Update,Profile Update issue #455,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0456,Technical,Login Problem,Login Problem issue #456,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0457,Sales,Product Inquiry,Product Inquiry issue #457,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0458,Account,Account Deletion,Account Deletion issue #458,This ticket describes a problem related to account deletion.,Submit an account deletion request via support.
+TKT0459,Account,Profile Update,Profile Update issue #459,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0460,Account,Password Reset,Password Reset issue #460,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0461,Billing,Invoice Issue,Invoice Issue issue #461,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0462,Sales,Product Inquiry,Product Inquiry issue #462,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0463,Sales,Product Inquiry,Product Inquiry issue #463,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0464,Sales,Discount Request,Discount Request issue #464,This ticket describes a problem related to discount request.,Submit a discount request via the sales portal.
+TKT0465,Sales,Product Inquiry,Product Inquiry issue #465,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0466,Billing,Invoice Issue,Invoice Issue issue #466,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0467,Sales,Product Inquiry,Product Inquiry issue #467,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0468,Billing,Payment Failed,Payment Failed issue #468,This ticket describes a problem related to payment failed.,Ensure your payment method is valid and retry the transaction.
+TKT0469,Billing,Refund Request,Refund Request issue #469,This ticket describes a problem related to refund request.,Submit a refund request via our refund portal. Support will process it within 5 days.
+TKT0470,Sales,Order Status,Order Status issue #470,This ticket describes a problem related to order status.,Track your order status in the orders portal.
+TKT0471,Billing,Payment Failed,Payment Failed issue #471,This ticket describes a problem related to payment failed.,Ensure your payment method is valid and retry the transaction.
+TKT0472,Account,Account Deletion,Account Deletion issue #472,This ticket describes a problem related to account deletion.,Submit an account deletion request via support.
+TKT0473,Account,Profile Update,Profile Update issue #473,This ticket describes a problem related to profile update.,Update your profile info via the account settings page.
+TKT0474,Account,Account Deletion,Account Deletion issue #474,This ticket describes a problem related to account deletion.,Submit an account deletion request via support.
+TKT0475,Technical,Feature Request,Feature Request issue #475,This ticket describes a problem related to feature request.,Submit your feature request; our product team will review it.
+TKT0476,General,Complaint,Complaint issue #476,This ticket describes a problem related to complaint.,Submit your complaint via the support form; we will follow up.
+TKT0477,Technical,Feature Request,Feature Request issue #477,This ticket describes a problem related to feature request.,Submit your feature request; our product team will review it.
+TKT0478,Billing,Invoice Issue,Invoice Issue issue #478,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0479,Billing,Refund Request,Refund Request issue #479,This ticket describes a problem related to refund request.,Submit a refund request via our refund portal. Support will process it within 5 days.
+TKT0480,Sales,Product Inquiry,Product Inquiry issue #480,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0481,Technical,Login Problem,Login Problem issue #481,This ticket describes a problem related to login problem.,Reset your password or check account lock status.
+TKT0482,General,Feedback,Feedback issue #482,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0483,Account,Account Deletion,Account Deletion issue #483,This ticket describes a problem related to account deletion.,Submit an account deletion request via support.
+TKT0484,Account,Account Deletion,Account Deletion issue #484,This ticket describes a problem related to account deletion.,Submit an account deletion request via support.
+TKT0485,General,Other,Other issue #485,This ticket describes a problem related to other.,Contact support for assistance.
+TKT0486,General,Feedback,Feedback issue #486,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0487,Account,Password Reset,Password Reset issue #487,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0488,Sales,Discount Request,Discount Request issue #488,This ticket describes a problem related to discount request.,Submit a discount request via the sales portal.
+TKT0489,Account,Account Deletion,Account Deletion issue #489,This ticket describes a problem related to account deletion.,Submit an account deletion request via support.
+TKT0490,Account,Account Deletion,Account Deletion issue #490,This ticket describes a problem related to account deletion.,Submit an account deletion request via support.
+TKT0491,General,Feedback,Feedback issue #491,This ticket describes a problem related to feedback.,Thank you for your feedback! We will review it promptly.
+TKT0492,Account,Password Reset,Password Reset issue #492,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0493,Billing,Invoice Issue,Invoice Issue issue #493,This ticket describes a problem related to invoice issue.,Check your invoices in the billing portal or contact support.
+TKT0494,General,Other,Other issue #494,This ticket describes a problem related to other.,Contact support for assistance.
+TKT0495,Account,Password Reset,Password Reset issue #495,This ticket describes a problem related to password reset.,Reset your password using the 'Forgot Password' link.
+TKT0496,Sales,Product Inquiry,Product Inquiry issue #496,This ticket describes a problem related to product inquiry.,Check product details on our catalog or contact sales.
+TKT0497,General,Complaint,Complaint issue #497,This ticket describes a problem related to complaint.,Submit your complaint via the support form; we will follow up.
+TKT0498,Sales,Discount Request,Discount Request issue #498,This ticket describes a problem related to discount request.,Submit a discount request via the sales portal.
+TKT0499,General,Complaint,Complaint issue #499,This ticket describes a problem related to complaint.,Submit your complaint via the support form; we will follow up.

@@ -1,0 +1,20 @@
+# Python virtual environments
+.venv/
+hf_env/
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# IDE/project-specific files
+.vscode/
+.idea/
+
+# HuggingFace models (optional if large)
+*.pkl
+*.pt
+
+# Logs
+*.log
+
