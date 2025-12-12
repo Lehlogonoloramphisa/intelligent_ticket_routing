@@ -131,14 +131,12 @@ python -c "from huggingface_hub import hf_hub_download; hf_hub_download('Lehlogo
 
 # Run inference on new tickets
 python src/inference.py --tickets data/new_tickets.csv
-
 ---
-
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
-
+---
 MIT License
 
 Copyright (c) 2025 Lehlogonolo Ramphisa
